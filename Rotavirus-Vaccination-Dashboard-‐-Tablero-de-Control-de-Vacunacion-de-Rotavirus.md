@@ -24,6 +24,7 @@ From a technical perspective, a full **cloud-based Business Intelligence solutio
 
 ## Resources:
 📄 [Rotavirus Project Documentation] (https://github.com/Sebys99/Portafolio/blob/ede2f56cd4eb33a0be110717cb5e8488c190ad60/Vacunacion%20Rotavirus%20Colombia/Informe%20Final.pdf) Only in Spanish
+
 📽️ [Watch Video Showcase](https://youtu.be/c4dr1EqSqH8?si=iakkiCfiMzRieUaT) Only in Spanish
 
 
@@ -49,6 +50,7 @@ Desde el punto de vista técnico, se diseñó una solución completa de **Busine
 
 ## Recursos:
 📄 [Proyecto Rotavirus Documentación] (https://github.com/Sebys99/Portafolio/blob/ede2f56cd4eb33a0be110717cb5e8488c190ad60/Vacunacion%20Rotavirus%20Colombia/Informe%20Final.pdf) Only in Spanish
+
 📽️ [Mira Video Presentacion](https://youtu.be/c4dr1EqSqH8?si=iakkiCfiMzRieUaT) Only in Spanish
 
 Este proyecto demuestra cómo el análisis de datos puede apoyar decisiones clínicas y de política pública, integrando herramientas de ingeniería de datos, visualización y análisis inferencial para generar conocimiento accionable.
