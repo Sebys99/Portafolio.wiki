@@ -1,3 +1,10 @@
+## Pictures / Imagenes
+
+![Clinical](https://github.com/Sebys99/Portafolio/blob/9175033dcacd0c1eacd84dd0770878e3fb72407d/Vacunacion%20Rotavirus%20Colombia/Clinical%20dashboard.png)
+
+![Descriptive](https://github.com/Sebys99/Portafolio/blob/9175033dcacd0c1eacd84dd0770878e3fb72407d/Vacunacion%20Rotavirus%20Colombia/Descriptive%20dashboard.png)
+
+![Inferential](https://github.com/Sebys99/Portafolio/blob/9175033dcacd0c1eacd84dd0770878e3fb72407d/Vacunacion%20Rotavirus%20Colombia/Inferential%20dashboard.png)
 # 🇬🇧 Project Description – Rotavirus Vaccination Coverage in Valle del Cauca (2009–2010)
 
 This project evaluates **rotavirus vaccination coverage** in children under one year of age in **Valle del Cauca**, Colombia, during the first two years of vaccine implementation under the **Expanded Immunization Program (PAI)**. The main goal was to identify geographic and socioeconomic factors affecting access to vaccination, such as **municipal rurality**, **integral development index**, and **distance to the departmental capital**.
@@ -14,6 +21,12 @@ From a technical perspective, a full **cloud-based Business Intelligence solutio
 - Coverage increased from **47.75% in 2009** to **69.07% in 2010**, though still below the 70% target.
 - Municipalities with higher development indices and shorter distances to the capital showed better vaccination rates.
 - Rurality was a significant barrier in 2009 but showed relative improvement in 2010.
+
+## Resources:
+📄 [Rotavirus Project Documentation] (https://github.com/Sebys99/Portafolio/blob/ede2f56cd4eb33a0be110717cb5e8488c190ad60/Vacunacion%20Rotavirus%20Colombia/Informe%20Final.pdf) Only in Spanish
+📽️ [Watch Video Showcase](https://youtu.be/c4dr1EqSqH8?si=iakkiCfiMzRieUaT) Only in Spanish
+
+
 
 This project showcases how data analysis can support clinical and policy decisions, integrating data engineering, visualization, and inferential analysis to generate actionable insights.
 
@@ -33,6 +46,10 @@ Desde el punto de vista técnico, se diseñó una solución completa de **Busine
 - La cobertura aumentó de **47.75% en 2009** a **69.07% en 2010**, aunque sin alcanzar la meta del 70%.
 - Municipios con mayor índice de desarrollo y menor distancia a la capital departamental presentaron mejores tasas de vacunación.
 - La ruralidad fue una barrera significativa en 2009, pero en 2010 mostró una mejora relativa.
+
+## Recursos:
+📄 [Proyecto Rotavirus Documentación] (https://github.com/Sebys99/Portafolio/blob/ede2f56cd4eb33a0be110717cb5e8488c190ad60/Vacunacion%20Rotavirus%20Colombia/Informe%20Final.pdf) Only in Spanish
+📽️ [Mira Video Presentacion](https://youtu.be/c4dr1EqSqH8?si=iakkiCfiMzRieUaT) Only in Spanish
 
 Este proyecto demuestra cómo el análisis de datos puede apoyar decisiones clínicas y de política pública, integrando herramientas de ingeniería de datos, visualización y análisis inferencial para generar conocimiento accionable.
 
